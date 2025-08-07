@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Flex 속성 실험</title>
+    <style>
+      .container {
+        display: flex;
+        flex-wrap: wrap; /* 줄바꿈 허용 */
+        width: 500px;
+        height: 400px;
+        background-color: #eee;
+        border: 3px solid #aaa;
+
+        /* 여기에 실험하고 싶은 속성을 바꿔보세요 */
+        justify-content: center;
+        align-items: flex-end;
+        align-content: ;
+      }
+
+      .box {
+        width: 80px;
+        margin: 10px;
+        background-color: steelblue;
+        color: white;
+        text-align: center;
+        font-weight: bold;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /* 각 박스 높이를 다르게 설정 */
+      .box1 {
+        height: 60px;
+      }
+      .box2 {
+        height: 100px;
+      }
+      .box3 {
+        height: 40px;
+      }
+      .box4 {
+        height: 80px;
+      }
+      .box5 {
+        height: 70px;
+      }
+      .box6 {
+        height: 90px;
+      }
+      .box7 {
+        height: 50px;
+      }
+      .box8 {
+        height: 110px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Flex 정렬 실험</h2>
+    <p>아래 속성들을 바꿔보면서 어떤 정렬 변화가 생기는지 확인해보세요:</p>
+    <ul>
+      <li>
+        <code>justify-content</code>: 주축(가로) 정렬 → center, space-between,
+        flex-end 등
+      </li>
+      <li>
+        <code>align-items</code>: 교차축(세로) 정렬 → stretch, flex-start,
+        center, flex-end
+      </li>
+      <li>
+        <code>align-content</code>: 줄 전체의 세로 정렬 (줄바꿈이 있을 때만 효과
+        있음)
+      </li>
+    </ul>
+
+    <div class="container">
+      <div class="box box1">1</div>
+      <div class="box box2">2</div>
+      <div class="box box3">3</div>
+      <div class="box box4">4</div>
+      <div class="box box5">5</div>
+      <div class="box box6">6</div>
+      <div class="box box7">7</div>
+      <div class="box box8">8</div>
+    </div>
+  </body>
+</html>

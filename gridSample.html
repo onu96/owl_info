@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Grid 레이아웃</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: grid;
+        grid-template-rows: 60px 1fr 60px;
+        grid-template-columns: 200px 1fr;
+        grid-template-areas:
+          "header  header"
+          "sidebar content"
+          "footer  footer";
+      }
+
+      header {
+        grid-area: header;
+        background-color: #444;
+        color: white;
+        text-align: center;
+        line-height: 60px;
+      }
+
+      .sidebar {
+        grid-area: sidebar;
+        background-color: #aaa;
+        text-align: center;
+        line-height: 400px;
+      }
+
+      .content {
+        grid-area: content;
+        background-color: #ddd;
+        text-align: center;
+        line-height: 400px;
+      }
+
+      footer {
+        grid-area: footer;
+        background-color: #444;
+        color: white;
+        text-align: center;
+        line-height: 60px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>헤더</header>
+    <div class="sidebar">사이드바</div>
+    <div class="content">본문</div>
+    <footer>푸터</footer>
+  </body>
+</html>
